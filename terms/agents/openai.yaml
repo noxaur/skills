@@ -3,4 +3,4 @@ interface:
   short_description: "Learn the words for your request, then get it done"
   default_prompt: "Use $terms to give me the words for what I mean, then do the task."
 policy:
-  allow_implicit_invocation: false
+  allow_implicit_invocation: true
